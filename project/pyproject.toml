@@ -11,4 +11,9 @@ dependencies = [
     "pytest>=9.2.0",
 ]
 
+[tool.uv.workspace]
+members = [
+    "app",
+]
+
 
