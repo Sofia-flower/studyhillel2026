@@ -7,6 +7,13 @@ authors = [
     { name = "Axel F", email = "Axel@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "pytest>=9.2.0",
+]
+
+[tool.uv.workspace]
+members = [
+    "app",
+]
 
 
